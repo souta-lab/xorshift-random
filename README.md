@@ -50,7 +50,7 @@ npm test
 
 ## API
 
-- `XorshiftRandom(seed?)` — returns a float in `[0, 1)`. Optional integer seed.
+- `XorshiftRandom(seed?)`: returns a float in `[0, 1)`. Optional integer seed.
 
 ## How it works
 
